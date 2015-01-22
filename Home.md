@@ -22,6 +22,10 @@ Do you want to edit and organize your songs an your PC and use them with your ta
 
 Yes. Share the _cloudsheets folder in your google drive with your band colleagues. Your colleagues have to drag this shared folder to their own drive to the same position.
 
+## Want to lock to fullscreen by default? Want quick access to the app? 
+
+On smal devices it is useful to use the app in fullscreen mode to get a more 'real-app-store-app' behaviour. Most mobile browsers (like chrome) have a 'Add to home screen' function to add an icon on your home screen to start the browser in fullscreen with the bookmark.
+
 ## Status?
 
 CloudSheets is in beta status. It is feature complete for my own use case.
