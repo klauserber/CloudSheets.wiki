@@ -16,7 +16,23 @@ All your songs are stored on your local device. Please use the export function t
 
 ## What about using multible devices?
 
-Do you want to edit and organize your songs an your PC and use them with your tablet on stage? The cloud sync function is the best solution for this use case. Of course 
+Do you want to edit and organize your songs an your PC and use them with your tablet on stage? The cloud sync function is the best solution for this use case. You can also use the export/import functions in this case, but then you have to deal with the file transfer on your own.
+
+## Is it possible to share my songs and sets?
+
+Yes. Share the _cloudsheets folder in your google drive with your band colleagues. Your colleagues have to drag this shared folder to their own drive to the same position.
+
+## Status?
+
+CloudSheets is in beta status. It is feature complete for my own use case.
+
+## Future plans?
+
+Yes, of course!
+
+* Support for other file formats (pdf, jpg, png)
+* Support song books to organize songs in different lists for different bands.
+*  
 
 
 
