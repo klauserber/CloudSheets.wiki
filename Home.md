@@ -4,6 +4,19 @@
 
 It is an App to help musicans to organize there lyrics or lead sheets. Currently it deals only with simple plain text data to show what chords to play or which words to sing.
 
-All your songs are in a one alphabetic sorted list and you can create ...
+All your songs are in a one alphabetic sorted list and you can create set lists for your next gig to have the songs in order you whish to play them.
+
+## What do I need?
+
+CloudsSheets runs on everythings that has a modern browser including smartphones, tablets, PCs or Macs. Just visit http://cloudsheets.isium.de/pi/cs/cloudsheets.html. For the first run you need a internet connection, after that it runs completely offline.
+
+## Where is my data stored?
+
+All your songs are stored on your local device. Please use the export function to save your work or use the cloud sync function and store your data on Google Drive.
+
+## What about using multible devices?
+
+Do you want to edit and organize your songs an your PC and use them with your tablet on stage? The cloud sync function is the best solution for this use case. Of course 
+
 
 
