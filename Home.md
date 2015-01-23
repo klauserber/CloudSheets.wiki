@@ -26,6 +26,12 @@ Yes. Share the _cloudsheets folder in your google drive with your band colleague
 
 On smal devices it is useful to use the app in fullscreen mode to get a more 'real-app-store-app' behaviour. Most mobile browsers (like chrome) have a 'Add to home screen' function to add an icon on your home screen to start the browser in fullscreen with the bookmark.
 
+## Price?
+
+CloadSheets is totally free and open source. You can use it or download the source code or put it on your webspace or ...
+
+BTW, there are no advertisements.
+
 ## Status?
 
 CloudSheets is in beta status. It is feature complete for my own use case.
@@ -36,7 +42,7 @@ Yes, of course!
 
 * Support for other file formats (pdf, jpg, png)
 * Support song books to organize songs in different lists for different bands.
-*  
+* Supply a real app in the google play store
 
 
 
